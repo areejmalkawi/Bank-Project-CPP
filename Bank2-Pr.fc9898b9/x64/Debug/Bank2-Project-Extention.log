@@ -1,0 +1,4 @@
+﻿  Bank2-Project-Extention.cpp
+C:\Users\Areej\OneDrive\Desktop\Road Map\Course 7- Problem Solving Level 3\Bank2-Project-Extention\Bank2-Project-Extention.cpp(43,23): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Areej\OneDrive\Desktop\Road Map\Course 7- Problem Solving Level 3\Bank2-Project-Extention\Bank2-Project-Extention.cpp(443,1): warning C4715: 'UpdateClientByAccountNumber': not all control paths return a value
+  Bank2-Project-Extention.vcxproj -> C:\Users\Areej\OneDrive\Desktop\Road Map\Course 7- Problem Solving Level 3\Bank2-Project-Extention\x64\Debug\Bank2-Project-Extention.exe
